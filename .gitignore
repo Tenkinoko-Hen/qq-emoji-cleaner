@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+*.egg-info/
+
+# Build & Release binaries (published via GitHub Releases, not Git)
+build/
+dist/
+release/
+*.exe
+*.zip
+
+# Local promo / scratch / temporary files
+work/
+.fish_key.tmp
+*.tmp
+*.log
+self_test*.txt
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

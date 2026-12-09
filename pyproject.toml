@@ -1,0 +1,19 @@
+[project]
+name = "qq-emoji-cleaner"
+version = "2.4.2"
+description = "QQNT favorite emoji organizer, deduplicator, lossless exporter, local vault, and zero-injection visual batch cleaner"
+requires-python = ">=3.11"
+dependencies = [
+    "PySide6>=6.7",
+    "Pillow>=10.0",
+    "numpy>=1.26",
+    "mss>=9.0",
+    "pynput>=1.7",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
